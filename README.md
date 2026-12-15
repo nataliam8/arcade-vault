@@ -15,4 +15,9 @@ https://github.com/Klerith/fernando-skills
 npx skills@latest add Klerith/fernando-skills
 ```
 
-## Hola Mundo
+## Comandos
+
+- `npm run dev` — servidor de desarrollo (Turbopack)
+- `npm run build` / `npm start` — build y servidor de producción
+- `npm run lint` — ESLint (flat config en `eslint.config.mjs`, usa `eslint-config-next`)
+- No hay framework de tests configurado todavía.
