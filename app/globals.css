@@ -968,6 +968,18 @@
   .tw-section { margin-bottom: 14px; }
   .tw-label { font-family: var(--pixel); font-size: 9px; color: var(--ink-faint); letter-spacing: 0.14em; margin-bottom: 8px; }
 
+  /* footer */
+  .av-footer {
+    text-align: center;
+    padding: 24px 16px;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: var(--ink-faint);
+    border-top: 1px solid rgba(255,255,255,0.06);
+    margin-top: 48px;
+  }
+
   /* spinner */
   .spinner {
     display: inline-block;
