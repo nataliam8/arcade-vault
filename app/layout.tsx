@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Courier_Prime, JetBrains_Mono, Press_Start_2P } from "next/font/google";
 import "./globals.css";
+import { AuthProvider } from "@/app/context/auth";
+import Nav from "@/app/components/nav";
 
 // globals.css usa estas familias por su nombre real (--pixel y --mono), no por
 // la variable: Turbopack añade a la variable un respaldo Arial que no se puede
@@ -39,7 +41,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         <div className="av-bg" aria-hidden="true" />
         <div className="av-noise" aria-hidden="true" />
-        <div id="root">{children}</div>
+        <AuthProvider>
+          <Nav />
+          <main id="root">{children}</main>
+          <footer className="av-footer">
+            © 2026 ARCADE VAULT · HECHO CON PIXELES Y NEÓN · v2.6.0
+          </footer>
+        </AuthProvider>
       </body>
     </html>
   );
