@@ -1,6 +1,6 @@
 # SPEC 01 — MVP: Cinco pantallas de Arcade Vault
 
-> **Status:** Aprobado
+> **Status:** Implementado
 > **Depends on:** —
 > **Date:** 2026-12-28
 > **Objective:** Implementar las cinco pantallas del MVP (Biblioteca, Detalle, Reproductor, Auth y Salón de la Fama) como páginas Next.js con App Router, fieles al diseño de las plantillas, sin juegos reales.
