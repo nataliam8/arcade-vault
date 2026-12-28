@@ -26,6 +26,10 @@ const courierPrime = Courier_Prime({
   preload: false,
 });
 
+// Todas las páginas de este MVP son 'use client' con hooks dinámicos.
+// La optimización con Server Components queda diferida al siguiente spec.
+export const instant = false;
+
 export const metadata: Metadata = {
   title: "Arcade Vault",
   description:
