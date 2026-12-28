@@ -46,11 +46,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <div className="av-bg" aria-hidden="true" />
         <div className="av-noise" aria-hidden="true" />
         <AuthProvider>
-          <Nav />
-          <main id="root">{children}</main>
-          <footer className="av-footer">
-            © 2026 ARCADE VAULT · HECHO CON PIXELES Y NEÓN · v2.6.0
-          </footer>
+          <div id="root">
+            <Nav />
+            <main className="av-main">{children}</main>
+            <footer className="av-footer">
+              © 2026 ARCADE VAULT · HECHO CON PIXELES Y NEÓN · v2.6.0
+            </footer>
+          </div>
         </AuthProvider>
       </body>
     </html>
