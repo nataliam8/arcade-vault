@@ -49,6 +49,12 @@ export default function Nav() {
           >
             Salón de la Fama
           </a>
+          <a
+            className={pathname === '/about' ? 'active' : ''}
+            onClick={() => go('/about')}
+          >
+            Acerca de
+          </a>
         </div>
 
         <div className="spacer"></div>
@@ -102,6 +108,12 @@ export default function Nav() {
           onClick={() => go('/hall-of-fame')}
         >
           Salón de la Fama
+        </a>
+        <a
+          className={pathname === '/about' ? 'active' : ''}
+          onClick={() => go('/about')}
+        >
+          Acerca de
         </a>
         <a
           className={isActive('/auth') ? 'active' : ''}
