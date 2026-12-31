@@ -11,7 +11,7 @@ export default function Nav() {
   const { user, logout } = useAuth();
 
   const isActive = (path: string) => {
-    if (path === '/') return pathname === '/' || pathname.startsWith('/games');
+    if (path === '/') return pathname === '/';
     return pathname.startsWith(path);
   };
 
@@ -34,6 +34,12 @@ export default function Nav() {
           <a
             className={isActive('/') ? 'active' : ''}
             onClick={() => go('/')}
+          >
+            Inicio
+          </a>
+          <a
+            className={isActive('/games') ? 'active' : ''}
+            onClick={() => go('/games')}
           >
             Biblioteca
           </a>
@@ -82,6 +88,12 @@ export default function Nav() {
         <a
           className={isActive('/') ? 'active' : ''}
           onClick={() => go('/')}
+        >
+          Inicio
+        </a>
+        <a
+          className={isActive('/games') ? 'active' : ''}
+          onClick={() => go('/games')}
         >
           Biblioteca
         </a>
