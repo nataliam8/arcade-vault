@@ -1,6 +1,6 @@
 # SPEC 03 — About Page y envío de correo de contacto
 
-> **Status:** Aprobado
+> **Status:** Implementado
 > **Depends on:** SPEC 02
 > **Date:** 2026-12-31
 > **Objective:** Implementar la página `/about` fiel al template `references/templates/home-about/about.jsx`, conectar el formulario de contacto a Resend vía API Route, y añadir el enlace "Acerca de" al Nav global.
