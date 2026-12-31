@@ -1,6 +1,6 @@
 # SPEC 02 — Home Landing Page
 
-> **Status:** Aprobado
+> **Status:** Implementado
 > **Depends on:** SPEC 01
 > **Date:** 2026-12-28
 > **Objective:** Implementar la landing page en `/`, mover la Biblioteca a `/games` y actualizar la navegación global para reflejar la nueva estructura de rutas.
